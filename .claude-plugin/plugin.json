@@ -1,0 +1,10 @@
+{
+  "name": "oss-scout",
+  "version": "0.1.0",
+  "description": "Find beginner-friendly open source issues on GitHub (pick your own repos or discover them) and track the status of your pull requests.",
+  "author": {
+    "name": "Madhushalini Datthathiri"
+  },
+  "license": "MIT",
+  "keywords": ["github", "open-source", "good-first-issue", "pull-requests"]
+}

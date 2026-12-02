@@ -1,0 +1,13 @@
+{
+  "name": "oss-scout-marketplace",
+  "owner": {
+    "name": "Madhushalini Datthathiri"
+  },
+  "plugins": [
+    {
+      "name": "oss-scout",
+      "source": "./",
+      "description": "Find beginner-friendly GitHub issues (your repos or auto-discovered) and track your PR status."
+    }
+  ]
+}
